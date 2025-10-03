@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Portfolio Details - EasyFolio Bootstrap Template</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Questrial:wght@400&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: EasyFolio
+  * Template URL: https://bootstrapmade.com/easyfolio-bootstrap-portfolio-template/
+  * Updated: Feb 21 2025 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="portfolio-details-page">
+
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.webp" alt=""> -->
+        <h1 class="sitename"></h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="index.html#about" >About ME</a></li>
+          <li><a href="index.html#skills">Skills</a></li>
+          <li><a href="index.html#resume">Work &amp; Education</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+          
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <div class="header-social-links">
+        <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
+        <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title">
+      <div class="breadcrumbs">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html#projects"><i class="bi bi-house"></i> Home</a></li>
+            <!--<li class="breadcrumb-item"><a href="#">Category</a></li>-->
+            <li class="breadcrumb-item active current">Portfolio Details</li>
+          </ol>
+        </nav>
+      </div>
+
+      <div class="title-wrapper">
+        <h1>Portfolio Details</h1>
+        <p></p>
+      </div>
+    </div><!-- End Page Title -->
+
+    <!-- Portfolio Details Section -->
+    <section class="accordion-section section">
+      <div class="container" data-aos="fade-up">
+        <div class="accordion" id="portfolioAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                <i class="bi bi-cloud-arrow-up me-2"></i>Data Engineering &amp; Data Migration
+              </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#portfolioAccordion">
+              <div class="accordion-body">
+                <h3>MSSQL Data Migration</h3>
+                <p>
+                  Led a data migration project to transfer approximately 1.5 million live records from an on-premises SQL Server to a secure cloud environment. 
+                  <br>
+                  <strong>Tools Used:</strong>
+                  <ul>
+                    <li>Azure Data Factory</li>
+                    <li>SQL Server Integration Services (SSIS)</li>
+                    <li>Azure Blob Storage</li>
+                    <li>SQL Server Management Studio (SSMS)</li>
+                    <li>PowerShell Scripts</li>
+                  </ul>
+
+                  <strong>Key Steps Taken:</strong>
+                  <ol>
+                    <li>Performed data profiling and assessment to identify potential migration challenges.</li>
+                    <li>Designed an incremental migration strategy to minimize downtime and risk.</li>
+                    <li>Configured ETL pipelines using Azure Data Factory and SSIS for data extraction, transformation, and loading.</li>
+                    <li>Utilized Azure Blob Storage for interim staging and secure data transfer.</li>
+                    <li>Conducted comprehensive post-migration validation to ensure data integrity and completeness.</li>
+                  </ol>
+                    <strong>Challenges Faced &amp; Solutions:</strong>
+                    <ul>
+                    <li>
+                      <strong>Data Volume &amp; Downtime:</strong> Migrating a large dataset without disrupting business operations.
+                      <br>
+                      <em>Solution:</em> Used incremental migration and scheduled cutovers during off-peak hours to minimize downtime.
+                    </li>
+                    <li>
+                      <strong>Data Integrity:</strong> Ensuring all records were accurately transferred and validated.
+                      <br>
+                      <em>Solution:</em> Implemented comprehensive validation scripts and post-migration checks to confirm data completeness and accuracy.
+                    </li>
+                    <li>
+                      <strong>Security:</strong> Protecting sensitive data during transfer to the cloud.
+                      <br>
+                      <em>Solution:</em> Utilized encrypted connections and secure cloud storage, following best practices for data privacy.
+                    </li>
+                    <li>
+                      <strong>Performance:</strong> Slow transfer speeds due to large data volumes.
+                      <br>
+                      <em>Solution:</em> Optimized ETL pipelines and leveraged parallel processing to improve migration speed.
+                    </li>
+                    </ul>
+                  <strong>Project Outcome:</strong>
+                  <p>
+                    Successfully migrated all targeted records with zero data loss and minimal downtime. The migration improved data accessibility, scalability, and security by leveraging cloud infrastructure. Stakeholders reported enhanced system performance and reliability post-migration.
+                  </p>
+                </p>
+                <h3>PostgreSQL Data Migration</h3>
+                <p>
+                  Managed the migration of over 350,000 live records from a legacy application to a modern PostgreSQL-based system.
+                  <br>
+                  <strong>Tools Used:</strong>
+                  <ul>
+                  <li>PostgreSQL</li>
+                  <li>Python (Pandas, SQLAlchemy)</li>
+                  <li>Custom ETL Scripts</li>
+                  <li>pgAdmin</li>
+                  </ul>
+
+                  <strong>Key Steps Taken:</strong>
+                  <ol>
+                  <li>Analyzed legacy data structures and mapped them to the new PostgreSQL schema.</li>
+                  <li>Developed Python ETL scripts for data extraction, transformation, and loading.</li>
+                  <li>Implemented data validation and cleansing routines to ensure data quality.</li>
+                  <li>Performed incremental migration to minimize disruption to live operations.</li>
+                  <li>Conducted thorough post-migration testing and validation with stakeholders.</li>
+                  </ol>
+                  
+                  <strong>Challenges Faced &amp; Solutions:</strong>
+                  <ul>
+                    <li>
+                      <strong>Data Quality Issues:</strong> Encountered inconsistencies and missing values in legacy data. 
+                      <br>
+                      <em>Solution:</em> Developed robust data validation and cleansing routines using Python and SQL scripts to standardize and enrich data before migration.
+                    </li>
+                    <li>
+                      <strong>Downtime Minimization:</strong> Needed to ensure business continuity during migration.
+                      <br>
+                      <em>Solution:</em> Implemented incremental migration strategies and scheduled cutovers during off-peak hours to reduce impact on users.
+                    </li>
+                    <li>
+                      <strong>Schema Mismatches:</strong> Differences between source and target database schemas caused mapping challenges.
+                      <br>
+                      <em>Solution:</em> Performed detailed schema analysis and created mapping documents; used transformation scripts to align data structures.
+                    </li>
+                    <li>
+                      <strong>Performance Bottlenecks:</strong> Large data volumes led to slow transfer speeds.
+                      <br>
+                      <em>Solution:</em> Optimized ETL processes, leveraged parallel processing, and used cloud storage for efficient staging and transfer.
+                    </li>
+                    <li>
+                      <strong>Security &amp; Compliance:</strong> Ensured sensitive data was protected during migration.
+                      <br>
+                      <em>Solution:</em> Used encrypted connections, secure cloud storage, and followed best practices for data privacy and compliance.
+                    </li>
+                  </ul>
+                  <strong>Project Outcome:</strong>
+                  <p>
+                  Successfully transitioned all live records to the new application with no data loss. The migration improved system performance, maintainability, and enabled new features for end users.
+                  </p>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwo">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                <i class="bi bi-cpu me-2"></i>Machine Learning &amp; Artificial Intelligence
+              </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#portfolioAccordion">
+              <div class="accordion-body">
+                <h3>Predictive Student Performance using Machine Learning</h3>
+                <p>
+                  Developed a predictive analytics solution to identify students at risk of underperforming, enabling timely interventions in an educational setting.
+                  <br>
+                  <strong>Tools Used:</strong>
+                  <ul>
+                    <li>Python (scikit-learn, pandas, NumPy)</li>
+                    <li>Jupyter Notebook</li>
+                    <li>Azure Machine Learning</li>
+                    <li>Power BI</li>
+                  </ul>
+
+                  <strong>Key Steps Taken:</strong>
+                  <ol>
+                    <li>Collected and preprocessed academic records, attendance, and engagement data.</li>
+                    <li>Engineered features to capture patterns related to student performance and participation.</li>
+                    <li>Trained and evaluated machine learning models (Random Forest, Logistic Regression, XGBoost) to predict at-risk students.</li>
+                    <li>Deployed the best model as an API using Azure ML for real-time risk assessment.</li>
+                    <li>Integrated predictions into Power BI dashboards for educators and administrators.</li>
+                  </ol>
+
+                  <strong>Challenges Faced &amp; Solutions:</strong>
+                  <ul>
+                    <li>
+                      <strong>Imbalanced Data:</strong> Fewer students were at risk compared to the majority.
+                      <br>
+                      <em>Solution:</em> Used resampling techniques and appropriate evaluation metrics (F1-score, ROC-AUC).
+                    </li>
+                    <li>
+                      <strong>Data Privacy:</strong> Handling sensitive student information.
+                      <br>
+                      <em>Solution:</em> Applied data anonymization and followed strict privacy guidelines.
+                    </li>
+                    <li>
+                      <strong>Model Interpretability:</strong> Educators needed clear explanations for predictions.
+                      <br>
+                      <em>Solution:</em> Provided feature importance and visual explanations using SHAP values.
+                    </li>
+                  </ul>
+
+                  <strong>Project Outcome:</strong>
+                  <p>
+                    Enabled early identification of at-risk students, supporting targeted interventions and improving overall academic outcomes.
+                  </p>
+                </p>
+
+                <h3>Student Grouping with Unsupervised Learning</h3>
+                <p>
+                  Implemented student segmentation to support differentiated instruction and personalized learning strategies.
+                  <br>
+                  <strong>Tools Used:</strong>
+                  <ul>
+                    <li>Python (scikit-learn, pandas, matplotlib, seaborn)</li>
+                    <li>K-Means Clustering</li>
+                    <li>Tableau</li>
+                  </ul>
+
+                  <strong>Key Steps Taken:</strong>
+                  <ol>
+                    <li>Aggregated data on student performance, learning styles, and participation.</li>
+                    <li>Performed exploratory data analysis and feature scaling.</li>
+                    <li>Applied K-Means clustering to identify groups of students with similar learning needs.</li>
+                    <li>Visualized clusters and profiled segments for instructional planning.</li>
+                    <li>Collaborated with teachers to tailor support for each group.</li>
+                  </ol>
+
+                  <strong>Challenges Faced &amp; Solutions:</strong>
+                  <ul>
+                    <li>
+                      <strong>Choosing Optimal Number of Groups:</strong> Determining the right number of student segments.
+                      <br>
+                      <em>Solution:</em> Used the elbow method and silhouette analysis to select the optimal cluster count.
+                    </li>
+                    <li>
+                      <strong>Feature Selection:</strong> Identifying features that best represent learning differences.
+                      <br>
+                      <em>Solution:</em> Consulted with educators and analyzed feature importance.
+                    </li>
+                  </ul>
+
+                  <strong>Project Outcome:</strong>
+                  <p>
+                    Supported differentiated instruction, leading to improved student engagement and learning outcomes.
+                  </p>
+                </p>
+
+                <h3>Natural Language Processing (NLP) for Feedback Analysis</h3>
+                <p>
+                  Built an NLP pipeline to analyze student and parent feedback, extracting sentiment and key themes for school improvement.
+                  <br>
+                  <strong>Tools Used:</strong>
+                  <ul>
+                    <li>Python (NLTK, spaCy, scikit-learn)</li>
+                    <li>TextBlob</li>
+                    <li>Streamlit</li>
+                  </ul>
+
+                  <strong>Key Steps Taken:</strong>
+                  <ol>
+                    <li>Collected and cleaned feedback from surveys and open-ended responses.</li>
+                    <li>Tokenized and lemmatized text data for analysis.</li>
+                    <li>Trained sentiment classification models and compared with rule-based approaches.</li>
+                    <li>Deployed an interactive dashboard for real-time feedback monitoring.</li>
+                  </ol>
+
+                  <strong>Challenges Faced &amp; Solutions:</strong>
+                  <ul>
+                    <li>
+                      <strong>Ambiguity in Feedback:</strong> Some responses were nuanced or unclear.
+                      <br>
+                      <em>Solution:</em> Enhanced training data and experimented with advanced models (e.g., BERT).
+                    </li>
+                    <li>
+                      <strong>Multilingual Responses:</strong> Feedback was received in multiple languages.
+                      <br>
+                      <em>Solution:</em> Integrated language detection and translation APIs.
+                    </li>
+                  </ul>
+
+                  <strong>Project Outcome:</strong>
+                  <p>
+                    Provided actionable insights into student and parent sentiment, enabling responsive improvements in the educational environment.
+                  </p>
+                  <hr>
+                  <h3>AI-Assisted Diagnostic Imaging for Critical Care</h3>
+                  <p>
+                    <strong>Associated with:</strong> Department of Critical Care Medicine
+                  </p>
+                  <p>
+                    Diagnostic imaging in Canadian critical care settings faces challenges such as time-consuming manual interpretation and variability among radiologists, which can lead to diagnostic errors or delayed treatments. This project investigates the application of fine-tuned machine learning models to accelerate and standardize medical image diagnostics, aiming to improve health outcomes for Canadians.
+                  </p>
+                  <p>
+                    <strong>Model Architecture &amp; Training Pipeline:</strong>
+                    <ul>
+                      <li>
+                        <strong>Base Model:</strong> Xception (deep convolutional neural network with depthwise separable convolutions)
+                      </li>
+                      <li>
+                        <strong>Classification Head:</strong>
+                        <ul>
+                          <li>GlobalAveragePooling2D: Reduces feature maps to a vector</li>
+                          <li>Dense(256, activation='relu'): Fully connected layer with ReLU activation</li>
+                          <li>Dropout(0.5): Prevents overfitting</li>
+                          <li>Dense(3, activation='softmax'): Output layer for multi-class classification (3 classes)</li>
+                        </ul>
+                      </li>
+                      <li>
+                        <strong>Transfer Learning:</strong>
+                        <ul>
+                          <li>Pre-trained on ImageNet</li>
+                          <li>Initial training of custom classifier layers</li>
+                          <li>Fine-tuning deeper layers (after layer 100) for domain adaptation</li>
+                        </ul>
+                      </li>
+                      <li>
+                        <strong>Loss Function:</strong> Categorical cross-entropy with label smoothing to improve generalization
+                      </li>
+                      <li>
+                        <strong>Optimizer:</strong> Adam (learning rate = 1e-4)
+                      </li>
+                      <li>
+                        <strong>Training Enhancements:</strong> EarlyStopping, ModelCheckpoint, and ReduceLROnPlateau callbacks to manage learning rate, prevent overfitting, and save the best model
+                      </li>
+                    </ul>
+                  </p>
+                  <p>
+                    <strong>Skills &amp; Tools:</strong> ETL Tools, PySpark, Applied Machine Learning, GitHub, pytest, Web Services API, Statistical Analysis, Data Pipelines
+                  </p>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingThree">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                <i class="bi bi-bar-chart-line me-2"></i>Data Analytics &amp; Visualization
+              </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#portfolioAccordion">
+              <div class="accordion-body">
+                <h3>Healthcare Data Visualization Dashboard</h3>
+                <p>
+                  Designed and implemented interactive dashboards to monitor patient outcomes and hospital performance.
+                  <br>
+                  <strong>Tools Used:</strong>
+                  <ul>
+                    <li>Power BI</li>
+                    <li>Tableau</li>
+                    <li>SQL Server</li>
+                    <li>Python (Pandas, Matplotlib, Plotly)</li>
+                  </ul>
+                  <strong>Key Steps Taken:</strong>
+                  <ol>
+                    <li>Integrated data from EHR systems and hospital databases.</li>
+                    <li>Developed visualizations for patient flow, readmission rates, and treatment effectiveness.</li>
+                    <li>Enabled real-time monitoring and drill-down analytics for clinicians and administrators.</li>
+                  </ol>
+                  <strong>Outcome:</strong>
+                  <p>
+                    Improved decision-making and resource allocation, resulting in enhanced patient care and operational efficiency.
+                  </p>
+                </p>
+
+                <h3>Financial Risk &amp; Performance Analytics</h3>
+                <p>
+                  Built dashboards to visualize key financial metrics, risk indicators, and portfolio performance for finance teams.
+                  <br>
+                  <strong>Tools Used:</strong>
+                  <ul>
+                    <li>Power BI</li>
+                    <li>Excel</li>
+                    <li>Python (Seaborn, Plotly)</li>
+                    <li>SQL</li>
+                  </ul>
+                  <strong>Key Steps Taken:</strong>
+                  <ol>
+                    <li>Aggregated and cleansed financial data from multiple sources.</li>
+                    <li>Created interactive reports for risk exposure, asset allocation, and returns analysis.</li>
+                    <li>Automated data refresh and alerting for key risk thresholds.</li>
+                  </ol>
+                  <strong>Outcome:</strong>
+                  <p>
+                    Enabled proactive risk management and transparent reporting for stakeholders.
+                  </p>
+                </p>
+
+                <h3>Education Analytics &amp; Student Performance Visualization</h3>
+                <p>
+                  Developed dashboards to track student achievement, attendance, and engagement across schools.
+                  <br>
+                  <strong>Tools Used:</strong>
+                  <ul>
+                    <li>Tableau</li>
+                    <li>Google Data Studio</li>
+                    <li>Python (Altair, Plotly)</li>
+                  </ul>
+                  <strong>Key Steps Taken:</strong>
+                  <ol>
+                    <li>Consolidated data from SIS and learning management systems.</li>
+                    <li>Visualized trends in grades, participation, and intervention outcomes.</li>
+                    <li>Provided actionable insights for educators and administrators.</li>
+                  </ol>
+                  <strong>Outcome:</strong>
+                  <p>
+                    Supported data-driven instruction and improved student outcomes.
+                  </p>
+                </p>
+
+                <h3>Enterprise Operations &amp; KPI Dashboards</h3>
+                <p>
+                  Created executive dashboards to monitor business KPIs, sales performance, and operational efficiency.
+                  <br>
+                  <strong>Tools Used:</strong>
+                  <ul>
+                    <li>Power BI</li>
+                    <li>Tableau</li>
+                    <li>SQL</li>
+                    <li>Python (Dash, Plotly)</li>
+                  </ul>
+                  <strong>Key Steps Taken:</strong>
+                  <ol>
+                    <li>Integrated data from ERP, CRM, and custom business applications.</li>
+                    <li>Developed real-time visualizations for sales, inventory, and customer satisfaction.</li>
+                    <li>Enabled self-service analytics for business users.</li>
+                  </ol>
+                  <strong>Outcome:</strong>
+                  <p>
+                    Enhanced visibility into business operations and empowered data-driven decision-making.
+                  </p>
+                </p>
+
+                <p>
+                  <a href="https://github.com/your-github-username" target="_blank" rel="noopener">
+                    <i class="bi bi-github me-1"></i>View more projects on GitHub
+                  </a>
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingFour">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                <i class="bi bi-arrows-angle-expand me-2"></i>Data Interoperability
+              </button>
+            </h2>
+            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#portfolioAccordion">
+              <div class="accordion-body">
+                <h3>Practitioner Data Exchange – Word Continuous Education Alliance</h3>
+                <p>
+                  Collaborated with the Word Continuous Education Alliance to enable secure and seamless exchange of practitioner data across multiple educational and professional platforms.
+                  Middleware services developed in Python and C# handled data transformation, validation, and synchronization, ensuring data integrity and compliance with key data protection regulations. 
+                  Throughout the project, I prioritized adherence to prominent data protection acts, including the General Data Protection Regulation (GDPR) in Europe, the Health Insurance Portability 
+                  and Accountability Act (HIPAA) and California Consumer Privacy Act (CCPA) in the United States, and Ghana’s Data Protection Act, 2012 (Act 843). This approach enhanced operational 
+                  efficiency, minimized manual intervention, and provided stakeholders with unified, real-time access to critical information while maintaining strict data privacy and security standards.
+                    
+                  <br>
+                  <strong>Tools &amp; Technologies:</strong>
+                  <ul>
+                    <li>RESTful APIs (JSON, XML)</li>
+                    <li>HL7 FHIR Standards</li>
+                    <li>OAuth 2.0 Authentication</li>
+                    <li>Python (FastAPI, Requests)</li>
+                    <li>Azure API Management</li>
+                  </ul>
+                  <strong>Key Steps Taken:</strong>
+                  <ol>
+                    <li>Analyzed data requirements and mapped practitioner profiles to standardized data models (HL7 FHIR Practitioner resource).</li>
+                    <li>Developed secure RESTful APIs for real-time data exchange between alliance members.</li>
+                    <li>Implemented OAuth 2.0 for authentication and authorization, ensuring only trusted partners could access sensitive data.</li>
+                    <li>Established data validation and transformation routines to ensure consistency and interoperability.</li>
+                    <li>Monitored and logged all data exchanges for compliance and auditing purposes.</li>
+                  </ol>
+                  <strong>Challenges &amp; Solutions:</strong>
+                  <ul>
+                    <li>
+                      <strong>Data Privacy &amp; Security:</strong> Ensuring compliance with data protection regulations.
+                      <br>
+                      <em>Solution:</em> Used encrypted channels (HTTPS), strict access controls, and anonymization where required.
+                    </li>
+                    <li>
+                      <strong>Data Model Alignment:</strong> Variations in data formats across organizations.
+                      <br>
+                      <em>Solution:</em> Adopted HL7 FHIR as a common standard and built transformation layers for legacy systems.
+                    </li>
+                  </ul>
+                  <strong>Outcome:</strong>
+                  <p>
+                    Enabled efficient, secure, and standardized practitioner data exchange, reducing manual processes and improving data quality for alliance members.
+                  </p>
+                </p>
+                <hr>
+                <h3>Banking Data Exchange for Online Payments</h3>
+                <p>
+                  Led the integration of secure data exchange mechanisms with banking institutions to facilitate online payments for educational services and practitioner registrations.
+                  <br>
+                  <strong>Tools &amp; Technologies:</strong>
+                  <ul>
+                    <li>Banking APIs (Open Banking, ISO 20022)</li>
+                    <li>Payment Gateways (Stripe, PayPal, local banks)</li>
+                    <li>Webhooks &amp; Callback URLs</li>
+                    <li>SSL/TLS Encryption</li>
+                    <li>JavaScript, Python (Flask)</li>
+                  </ul>
+                  <strong>Key Steps Taken:</strong>
+                  <ol>
+                    <li>Integrated with multiple banking APIs to enable direct payment and reconciliation.</li>
+                    <li>Implemented secure payment flows using tokenization and PCI DSS-compliant practices.</li>
+                    <li>Developed webhook listeners to receive real-time payment status updates from banks.</li>
+                    <li>Automated the update of practitioner records upon successful payment confirmation.</li>
+                    <li>Provided detailed transaction logs and reporting for finance and compliance teams.</li>
+                  </ol>
+                  <strong>Challenges &amp; Solutions:</strong>
+                  <ul>
+                    <li>
+                      <strong>Bank API Variability:</strong> Different banks had unique API protocols and requirements.
+                      <br>
+                      <em>Solution:</em> Built abstraction layers and adapters to standardize integration across providers.
+                    </li>
+                    <li>
+                      <strong>Security &amp; Compliance:</strong> Handling sensitive payment and personal data.
+                      <br>
+                      <em>Solution:</em> Enforced end-to-end encryption, regular security audits, and compliance with PCI DSS.
+                    </li>
+                  </ul>
+                  <strong>Outcome:</strong>
+                  <p>
+                    Streamlined online payment processes, reduced manual intervention, and improved user experience for practitioners and administrators.
+                  </p>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingFive">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                <i class="bi bi-code-slash me-2"></i>Web &amp; Data Applications Development
+              </button>
+            </h2>
+            <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#portfolioAccordion">
+              <div class="accordion-body">
+                <h3>Licensing Automation for Nursing and Midwifery Council of Ghana</h3>
+                <p>
+                  <strong>Project Scope:</strong><br>
+                  The Nursing and Midwifery Council of Ghana sought to fully automate the practitioner licensing process. This required digitizing all examination components, including practical, care study, and written assessments.
+                </p>
+
+                <p>
+                  <strong>Project Deliverables:</strong>
+                  <ul>
+                    <li>
+                      <strong>Mobile Application (Android):</strong> Developed an app with integrated rating tools, enabling examiners to assess students in real time. Submitted marks are securely transmitted and stored on the server.
+                    </li>
+                    <li>
+                      <strong>Digital Examination Platform (Web):</strong> Implemented an open-source Moodle platform running on PostgreSQL and Apache web server for written exams.
+                    </li>
+                    <li>
+                      <strong>System Documentation:</strong> Delivered comprehensive documentation, including a database dictionary and project start architecture.
+                    </li>
+                  </ul>
+                </p>
+
+                <p>
+                  <strong>Project Achievements:</strong>
+                  <ul>
+                    <li>Reduced examination result publication time from 40 days to 10 days.</li>
+                    <li>Minimized errors associated with manual processes.</li>
+                    <li>Eliminated risks related to transporting physical examination scripts.</li>
+                    <li>Product deployed at: <a href="https://www.des.nmc.gov.gh" target="_blank" rel="noopener">https://www.des.nmc.gov.gh</a></li>
+                  </ul>
+                </p>
+
+                <p>
+                  <strong>Roles &amp; Responsibilities:</strong>
+                  <ul>
+                    <li>
+                      <strong>Project Planning:</strong> Defined project scope, goals, and objectives; developed detailed plans outlining tasks, resources, timelines, and deliverables.
+                    </li>
+                    <li>
+                      <strong>Team Coordination:</strong> Assembled and directed project teams, assigned tasks based on expertise, promoted collaboration, and resolved conflicts.
+                    </li>
+                    <li>
+                      <strong>Risk Management:</strong> Identified potential risks, analyzed impacts, and developed mitigation strategies to minimize disruptions.
+                    </li>
+                    <li>
+                      <strong>Quality Control:</strong> Implemented quality control processes to ensure deliverables met standards and client requirements.
+                    </li>
+                    <li>
+                      <strong>Solution Design:</strong> Designed technical solutions aligned with business goals and constraints, developed proof-of-concept projects, and performed design, debugging, and performance analysis.
+                    </li>
+                  </ul>
+                </p>
+                <hr>
+                <h3>Digital Examination System for Liberian Board for Nursing and Midwifery</h3>
+                <p>
+                  <strong>Project Scope:</strong><br>
+                  Design and implement a Digital Examination System for the Liberian Board for Nursing and Midwifery to replace the manual examination process.
+                </p>
+
+                <p>
+                  <strong>Project Deliverables:</strong>
+                  <ul>
+                    <li>
+                      <strong>Management Portal:</strong> Developed a portal to digitize and manage the manual process of record keeping.
+                    </li>
+                    <li>
+                      <strong>Digital Examination Platform (Web-based):</strong> Implemented an open-source Moodle platform running on a PostgreSQL database and Apache web server for online examinations.
+                    </li>
+                    <li>
+                      <strong>System Documentation:</strong> Delivered comprehensive documentation, including a database dictionary and project start architecture.
+                    </li>
+                  </ul>
+                </p>
+
+                <p>
+                  <strong>Project Achievements:</strong>
+                  <ul>
+                    <li>Reduced examination result publication time from 40 days to 10 days.</li>
+                    <li>Streamlined examination processes and improved data accuracy.</li>
+                    <li>Minimized risks associated with manual handling and storage of examination scripts.</li>
+                    <li>Product deployed at: <a href="https://www.des.lbnm.gov.lr" target="_blank" rel="noopener">https://www.des.lbnm.gov.lr</a></li>
+                  </ul>
+                </p>
+
+                <p>
+                  <strong>Roles &amp; Responsibilities:</strong>
+                  <ul>
+                    <li>
+                      <strong>Project Planning:</strong> Defined project scope, objectives, and deliverables; developed detailed project plans and timelines.
+                    </li>
+                    <li>
+                      <strong>System Design &amp; Architecture:</strong> Designed the technical architecture and selected appropriate open-source technologies.
+                    </li>
+                    <li>
+                      <strong>Implementation:</strong> Led the development and deployment of the management portal and digital examination platform.
+                    </li>
+                    <li>
+                      <strong>Team Coordination:</strong> Coordinated with cross-functional teams to ensure timely delivery and quality of deliverables.
+                    </li>
+                    <li>
+                      <strong>Quality Assurance:</strong> Established quality control processes and conducted testing to ensure system reliability and data integrity.
+                    </li>
+                    <li>
+                      <strong>Documentation:</strong> Prepared comprehensive system documentation and user guides for stakeholders.
+                    </li>
+                    <li>
+                      <strong>Stakeholder Engagement:</strong> Liaised with the Liberian Board for Nursing and Midwifery to gather requirements and provide training.
+                    </li>
+                  </ul>
+                </p>
+                <hr>
+                <h3>Management Information System (MIS)</h3>
+                <p>
+                  <strong>Project Scope:</strong><br>
+                  Designed and implemented a Management Information System to streamline data collection, reporting, and decision-making processes for a mid-sized organization. The system centralized disparate data sources and automated key business workflows.
+                </p>
+
+                <p>
+                  <strong>Technologies Used:</strong>
+                  <ul>
+                    <li>Python (Flask, SQLAlchemy)</li>
+                    <li>PostgreSQL</li>
+                    <li>Apache Web Server</li>
+                    <li>HTML5, CSS3, JavaScript (Bootstrap)</li>
+                  </ul>
+                </p>
+
+                <p>
+                  <strong>Key Features:</strong>
+                  <ul>
+                    <li>Role-based access control for administrators, managers, and staff.</li>
+                    <li>Customizable dashboards for real-time analytics and reporting.</li>
+                    <li>Automated data import/export and scheduled report generation.</li>
+                    <li>Audit trails and activity logging for compliance.</li>
+                    <li>Responsive web interface for desktop and mobile devices.</li>
+                  </ul>
+                </p>
+
+                <p>
+                  <strong>Project Achievements:</strong>
+                  <ul>
+                    <li>Reduced manual reporting time by over 60% through automation.</li>
+                    <li>Improved data accuracy and consistency across departments.</li>
+                    <li>Enabled management to make data-driven decisions with up-to-date insights.</li>
+                    <li>System deployed on secure Apache server with PostgreSQL backend.</li>
+                  </ul>
+                </p>
+
+                <p>
+                  <strong>Roles &amp; Responsibilities:</strong>
+                  <ul>
+                    <li>
+                      <strong>System Architecture:</strong> Designed the overall architecture, integrating Python backend with PostgreSQL and Apache.
+                    </li>
+                    <li>
+                      <strong>Backend Development:</strong> Developed RESTful APIs and business logic using Flask and SQLAlchemy.
+                    </li>
+                    <li>
+                      <strong>Database Design:</strong> Modeled relational database schema and implemented data migration scripts.
+                    </li>
+                    <li>
+                      <strong>Frontend Implementation:</strong> Built responsive user interfaces using Bootstrap and JavaScript.
+                    </li>
+                    <li>
+                      <strong>Deployment &amp; Maintenance:</strong> Configured Apache server, managed deployments, and provided ongoing support.
+                    </li>
+                  </ul>
+                  </p>
+                  <hr>
+                  <h3>Licensing Management System for Allied Health Professions Council</h3>
+                  <p>
+                    <strong>Project Scope:</strong><br>
+                    Developed a comprehensive Licensing Management System for the Allied Health Professions Council to streamline the registration, licensing, and renewal processes for allied health professionals nationwide.
+                  </p>
+
+                  <p>
+                    <strong>Technologies Used:</strong>
+                    <ul>
+                    <li>Python (Flask, SQLAlchemy)</li>
+                    <li>PostgreSQL</li>
+                    <li>HTML5, CSS3, JavaScript (Bootstrap)</li>
+                    <li>Apache Web Server</li>
+                    </ul>
+                  </p>
+
+                  <p>
+                    <strong>Key Features:</strong>
+                    <ul>
+                    <li>Online registration and application portal for professionals and institutions.</li>
+                    <li>Automated license issuance, renewal, and verification workflows.</li>
+                    <li>Role-based dashboards for council staff, applicants, and administrators.</li>
+                    <li>Integrated payment processing and receipt generation.</li>
+                    <li>Comprehensive reporting and audit trails for compliance.</li>
+                    </ul>
+                  </p>
+
+                  <p>
+                    <strong>Project Achievements:</strong>
+                    <ul>
+                    <li>Reduced manual paperwork and processing time for licensing activities.</li>
+                    <li>Improved data accuracy and accessibility for council staff and stakeholders.</li>
+                    <li>Enabled real-time license verification for employers and the public.</li>
+                    <li>Enhanced compliance with regulatory requirements and data protection standards.</li>
+                    </ul>
+                  </p>
+
+                  <p>
+                    <strong>Roles &amp; Responsibilities:</strong>
+                    <ul>
+                    <li>
+                      <strong>System Analysis &amp; Design:</strong> Gathered requirements, designed database schema, and defined system architecture.
+                    </li>
+                    <li>
+                      <strong>Backend Development:</strong> Implemented business logic and RESTful APIs using Flask and SQLAlchemy.
+                    </li>
+                    <li>
+                      <strong>Frontend Development:</strong> Built responsive user interfaces with Bootstrap and JavaScript.
+                    </li>
+                    <li>
+                      <strong>Deployment &amp; Support:</strong> Deployed the system on Apache server and provided ongoing technical support and maintenance.
+                    </li>
+                    </ul>
+                  </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingSix">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+                <i class="bi bi-diagram-3 me-2"></i>Wide Area Network (WAN) Design &amp; Implementation
+              </button>
+            </h2>
+            <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix" data-bs-parent="#portfolioAccordion">
+              <div class="accordion-body">
+                <h3>WAN Connectivity for Centralized Database Access</h3>
+                <p>
+                  Under my leadership, I designed and implemented a Wide Area Network (WAN) solution to connect 12 geographically distributed offices to a centralized database, ensuring secure, reliable, and high-performance access to critical business data.
+                </p>
+
+                <strong>Project Overview:</strong>
+                <ul>
+                  <li>Connected 12 branch offices to a central headquarters using a combination of leased lines, MPLS VPN, and secure site-to-site VPN tunnels.</li>
+                  <li>Centralized all business data in a secure on-premises data center with redundant connectivity and backup systems.</li>
+                  <li>Enabled real-time data access, synchronization, and reporting for all remote offices.</li>
+                </ul>
+
+                <strong>Technologies &amp; Tools Used:</strong>
+                <ul>
+                  <li>Cisco and MikroTik Routers &amp; Switches</li>
+                  <li>MPLS VPN, IPSec Site-to-Site VPN</li>
+                  <li>Firewall Appliances (Fortinet, pfSense)</li>
+                  <li>Active Directory &amp; Centralized Authentication</li>
+                  <li>SQL Server / PostgreSQL (Central Database)</li>
+                  <li>Network Monitoring Tools (PRTG, Zabbix)</li>
+                </ul>
+
+                <strong>Key Steps Taken:</strong>
+                <ol>
+                  <li>Assessed connectivity requirements and bandwidth needs for each office based on user count and application usage.</li>
+                  <li>Provisioned dedicated MPLS circuits and configured IPSec VPN tunnels for secure, encrypted communication between sites.</li>
+                  <li>Deployed redundant network hardware and failover links to maximize uptime and resilience.</li>
+                  <li>Implemented Quality of Service (QoS) policies to prioritize database traffic and ensure consistent performance.</li>
+                  <li>Centralized user authentication and access control using Active Directory and group policies.</li>
+                  <li>Monitored network health and performance, proactively addressing issues to minimize downtime.</li>
+                </ol>
+
+                <strong>Challenges &amp; Solutions:</strong>
+                <ul>
+                  <li>
+                    <strong>Network Latency:</strong> Some remote offices experienced high latency due to distance.<br>
+                    <em>Solution:</em> Optimized routing, enabled local caching, and prioritized critical traffic using QoS.
+                  </li>
+                  <li>
+                    <strong>Security:</strong> Needed to protect sensitive data in transit.<br>
+                    <em>Solution:</em> Used strong encryption (IPSec), firewalls, and regular security audits.
+                  </li>
+                  <li>
+                    <strong>Reliability:</strong> Ensured continuous access despite ISP outages.<br>
+                    <em>Solution:</em> Deployed redundant links and automatic failover configurations.
+                  </li>
+                </ul>
+
+                <strong>Outcome:</strong>
+                <p>
+                  All 12 offices gained secure, high-availability access to the centralized database, enabling real-time collaboration, streamlined operations, and improved data consistency across the organization.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    
+    <!-- /Portfolio Details Section -->
+
+  </main>
+
+  <footer id="footer" class="footer">
+
+    <div class="container">
+      
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+  <!--Jss for opening accordion -->
+  <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var hash = window.location.hash;
+    if (hash && document.querySelector(hash + ".accordion-collapse")) {
+      var collapseEl = document.querySelector(hash + ".accordion-collapse");
+      var bsCollapse = new bootstrap.Collapse(collapseEl, { toggle: true });
+      // Optionally, scroll to the accordion
+      collapseEl.scrollIntoView({ behavior: "smooth" });
+    }
+  });
+</script>
+<!--End of script-->
+
+</body>
+
+</html>
